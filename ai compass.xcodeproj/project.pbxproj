@@ -1,0 +1,614 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B36873DB2E5A8CA30084867A /* ai_compassApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B36873DA2E5A8CA30084867A /* ai_compassApp.swift */; };
+		B36873DD2E5A8CA30084867A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B36873DC2E5A8CA30084867A /* ContentView.swift */; };
+		B36873DF2E5A8CA40084867A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B36873DE2E5A8CA40084867A /* Assets.xcassets */; };
+		B36873E32E5A8CA40084867A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B36873E22E5A8CA40084867A /* Preview Assets.xcassets */; };
+		B36873ED2E5A8CA40084867A /* ai_compassTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B36873EC2E5A8CA40084867A /* ai_compassTests.swift */; };
+		B36873F72E5A8CA40084867A /* ai_compassUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B36873F62E5A8CA40084867A /* ai_compassUITests.swift */; };
+		B36873F92E5A8CA40084867A /* ai_compassUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B36873F82E5A8CA40084867A /* ai_compassUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B36873E92E5A8CA40084867A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B36873CF2E5A8CA30084867A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B36873D62E5A8CA30084867A;
+			remoteInfo = "ai compass";
+		};
+		B36873F32E5A8CA40084867A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B36873CF2E5A8CA30084867A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B36873D62E5A8CA30084867A;
+			remoteInfo = "ai compass";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B36873D72E5A8CA30084867A /* ai compass.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ai compass.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B36873DA2E5A8CA30084867A /* ai_compassApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ai_compassApp.swift; sourceTree = "<group>"; };
+		B36873DC2E5A8CA30084867A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B36873DE2E5A8CA40084867A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B36873E02E5A8CA40084867A /* ai_compass.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ai_compass.entitlements; sourceTree = "<group>"; };
+		B36873E22E5A8CA40084867A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		B36873E82E5A8CA40084867A /* ai compassTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ai compassTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B36873EC2E5A8CA40084867A /* ai_compassTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ai_compassTests.swift; sourceTree = "<group>"; };
+		B36873F22E5A8CA40084867A /* ai compassUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ai compassUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B36873F62E5A8CA40084867A /* ai_compassUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ai_compassUITests.swift; sourceTree = "<group>"; };
+		B36873F82E5A8CA40084867A /* ai_compassUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ai_compassUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B36873D42E5A8CA30084867A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B36873E52E5A8CA40084867A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B36873EF2E5A8CA40084867A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B36873CE2E5A8CA30084867A = {
+			isa = PBXGroup;
+			children = (
+				B36873D92E5A8CA30084867A /* ai compass */,
+				B36873EB2E5A8CA40084867A /* ai compassTests */,
+				B36873F52E5A8CA40084867A /* ai compassUITests */,
+				B36873D82E5A8CA30084867A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B36873D82E5A8CA30084867A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B36873D72E5A8CA30084867A /* ai compass.app */,
+				B36873E82E5A8CA40084867A /* ai compassTests.xctest */,
+				B36873F22E5A8CA40084867A /* ai compassUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B36873D92E5A8CA30084867A /* ai compass */ = {
+			isa = PBXGroup;
+			children = (
+				B36873DA2E5A8CA30084867A /* ai_compassApp.swift */,
+				B36873DC2E5A8CA30084867A /* ContentView.swift */,
+				B36873DE2E5A8CA40084867A /* Assets.xcassets */,
+				B36873E02E5A8CA40084867A /* ai_compass.entitlements */,
+				B36873E12E5A8CA40084867A /* Preview Content */,
+			);
+			path = "ai compass";
+			sourceTree = "<group>";
+		};
+		B36873E12E5A8CA40084867A /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				B36873E22E5A8CA40084867A /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		B36873EB2E5A8CA40084867A /* ai compassTests */ = {
+			isa = PBXGroup;
+			children = (
+				B36873EC2E5A8CA40084867A /* ai_compassTests.swift */,
+			);
+			path = "ai compassTests";
+			sourceTree = "<group>";
+		};
+		B36873F52E5A8CA40084867A /* ai compassUITests */ = {
+			isa = PBXGroup;
+			children = (
+				B36873F62E5A8CA40084867A /* ai_compassUITests.swift */,
+				B36873F82E5A8CA40084867A /* ai_compassUITestsLaunchTests.swift */,
+			);
+			path = "ai compassUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B36873D62E5A8CA30084867A /* ai compass */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B36873FC2E5A8CA40084867A /* Build configuration list for PBXNativeTarget "ai compass" */;
+			buildPhases = (
+				B36873D32E5A8CA30084867A /* Sources */,
+				B36873D42E5A8CA30084867A /* Frameworks */,
+				B36873D52E5A8CA30084867A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ai compass";
+			productName = "ai compass";
+			productReference = B36873D72E5A8CA30084867A /* ai compass.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B36873E72E5A8CA40084867A /* ai compassTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B36873FF2E5A8CA40084867A /* Build configuration list for PBXNativeTarget "ai compassTests" */;
+			buildPhases = (
+				B36873E42E5A8CA40084867A /* Sources */,
+				B36873E52E5A8CA40084867A /* Frameworks */,
+				B36873E62E5A8CA40084867A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B36873EA2E5A8CA40084867A /* PBXTargetDependency */,
+			);
+			name = "ai compassTests";
+			productName = "ai compassTests";
+			productReference = B36873E82E5A8CA40084867A /* ai compassTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B36873F12E5A8CA40084867A /* ai compassUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B36874022E5A8CA40084867A /* Build configuration list for PBXNativeTarget "ai compassUITests" */;
+			buildPhases = (
+				B36873EE2E5A8CA40084867A /* Sources */,
+				B36873EF2E5A8CA40084867A /* Frameworks */,
+				B36873F02E5A8CA40084867A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B36873F42E5A8CA40084867A /* PBXTargetDependency */,
+			);
+			name = "ai compassUITests";
+			productName = "ai compassUITests";
+			productReference = B36873F22E5A8CA40084867A /* ai compassUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B36873CF2E5A8CA30084867A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					B36873D62E5A8CA30084867A = {
+						CreatedOnToolsVersion = 15.3;
+					};
+					B36873E72E5A8CA40084867A = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = B36873D62E5A8CA30084867A;
+					};
+					B36873F12E5A8CA40084867A = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = B36873D62E5A8CA30084867A;
+					};
+				};
+			};
+			buildConfigurationList = B36873D22E5A8CA30084867A /* Build configuration list for PBXProject "ai compass" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B36873CE2E5A8CA30084867A;
+			productRefGroup = B36873D82E5A8CA30084867A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B36873D62E5A8CA30084867A /* ai compass */,
+				B36873E72E5A8CA40084867A /* ai compassTests */,
+				B36873F12E5A8CA40084867A /* ai compassUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B36873D52E5A8CA30084867A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B36873E32E5A8CA40084867A /* Preview Assets.xcassets in Resources */,
+				B36873DF2E5A8CA40084867A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B36873E62E5A8CA40084867A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B36873F02E5A8CA40084867A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B36873D32E5A8CA30084867A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B36873DD2E5A8CA30084867A /* ContentView.swift in Sources */,
+				B36873DB2E5A8CA30084867A /* ai_compassApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B36873E42E5A8CA40084867A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B36873ED2E5A8CA40084867A /* ai_compassTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B36873EE2E5A8CA40084867A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B36873F72E5A8CA40084867A /* ai_compassUITests.swift in Sources */,
+				B36873F92E5A8CA40084867A /* ai_compassUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B36873EA2E5A8CA40084867A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B36873D62E5A8CA30084867A /* ai compass */;
+			targetProxy = B36873E92E5A8CA40084867A /* PBXContainerItemProxy */;
+		};
+		B36873F42E5A8CA40084867A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B36873D62E5A8CA30084867A /* ai compass */;
+			targetProxy = B36873F32E5A8CA40084867A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B36873FA2E5A8CA40084867A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B36873FB2E5A8CA40084867A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B36873FD2E5A8CA40084867A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "ai compass/ai_compass.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ai compass/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "wedevelop.ai-compass";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B36873FE2E5A8CA40084867A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "ai compass/ai_compass.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ai compass/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "wedevelop.ai-compass";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B36874002E5A8CA40084867A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "wedevelop.ai-compassTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ai compass.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ai compass";
+			};
+			name = Debug;
+		};
+		B36874012E5A8CA40084867A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "wedevelop.ai-compassTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ai compass.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ai compass";
+			};
+			name = Release;
+		};
+		B36874032E5A8CA40084867A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "wedevelop.ai-compassUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "ai compass";
+			};
+			name = Debug;
+		};
+		B36874042E5A8CA40084867A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "wedevelop.ai-compassUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "ai compass";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B36873D22E5A8CA30084867A /* Build configuration list for PBXProject "ai compass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B36873FA2E5A8CA40084867A /* Debug */,
+				B36873FB2E5A8CA40084867A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B36873FC2E5A8CA40084867A /* Build configuration list for PBXNativeTarget "ai compass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B36873FD2E5A8CA40084867A /* Debug */,
+				B36873FE2E5A8CA40084867A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B36873FF2E5A8CA40084867A /* Build configuration list for PBXNativeTarget "ai compassTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B36874002E5A8CA40084867A /* Debug */,
+				B36874012E5A8CA40084867A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B36874022E5A8CA40084867A /* Build configuration list for PBXNativeTarget "ai compassUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B36874032E5A8CA40084867A /* Debug */,
+				B36874042E5A8CA40084867A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B36873CF2E5A8CA30084867A /* Project object */;
+}
